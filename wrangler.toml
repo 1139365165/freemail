@@ -13,16 +13,16 @@ database_id = "c66e2919-9c12-47c8-bd01-093ccd57d457" # 你的database_id
 # 环境变量
 [vars]
 # FORWARD_RULES="[{"prefix":"vip","email":"a@example.com"},{"prefix":"*","email":"example@qq.com"}]"
-ADMIN_NAME=""
-ADMIN_PASSWORD=""
-GUEST_PASSWORD="guest"
-JWT_TOKEN="dfvhluhdaslufhvdv"
-JWT_TOKENGUEST_PASSWORD="dfsfsfxzcv"
-SESSION_EXPIRE_DAYS="365"
-MAIL_DOMAIN="你的域名列表"
-RESEND_API_KEY="RESEND发件密钥"
-SENDFLARE_API_KEY="SENDFLARE发件密钥"
-CYBERPERSONS_API_KEY="CYBERPERSONS发件密钥"
+ADMIN_NAME = "admin"
+ADMIN_PASSWORD = "123456"
+CYBERPERSONS_API_KEY = "CYBERPERSONS发件密钥"
+GUEST_PASSWORD = "guest"
+JWT_TOKEN = "7iQX_JP-Aje9OGLJwEbF-DqXIbCdEgCC8z96W1IU_ao"
+JWT_TOKENGUEST_PASSWORD = "123456"
+MAIL_DOMAIN = "gjm.indevs.in"
+RESEND_API_KEY = "RESEND发件密钥"
+SENDFLARE_API_KEY = "SENDFLARE发件密钥"
+SESSION_EXPIRE_DAYS = "365"
 
 
 # 静态资源目录（Workers + Assets）
