@@ -6,7 +6,7 @@ keep_vars=true
 
 # D1 数据库绑定
 [[d1_databases]]
-binding = "maill_free_db"
+binding = "TEMP_MAIL_DB"
 database_name = "mail_free_db" #你的d1数据库名称
 database_id = "c66e2919-9c12-47c8-bd01-093ccd57d457" # 你的database_id
 # 登录会话过期时间（单位：天，默认7天）
